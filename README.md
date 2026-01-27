@@ -1,4 +1,4 @@
-# 📊 Projet 03 - Analyse et Visualisation des Données RH (People Analytics)
+# 📊 Analyse et Visualisation des Données RH (People Analytics)
 
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/streamlit-1.28-FF4B4B.svg)](https://streamlit.io/)
